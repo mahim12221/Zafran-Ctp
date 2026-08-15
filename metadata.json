@@ -1,0 +1,6 @@
+{
+  "name": "Zafran - Bangladesh Tech & Gadgets Marketplace",
+  "description": "Multi-vendor tech and gadgets e-commerce marketplace in Bangladesh featuring genuine electronics, flagship smartphones, laptops, audio gear, live 64-district order tracking, and instant bKash/Nagad/COD checkout.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
